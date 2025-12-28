@@ -1,0 +1,12 @@
+{
+  "name": "duduivhub",
+  "version": "1.0.0",
+  "description": "Trip based website backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
